@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fit3Nav</string>
+    <string name="channel_ongoing_name">길안내 상시 상태</string>
+    <string name="channel_ongoing_desc">화면이 꺼져도 현재 위치와 다음 방향을 무음으로 갱신합니다.</string>
+    <string name="channel_turn_alert_name">회전 지점 진동 알림</string>
+    <string name="channel_turn_alert_desc">회전 지점에 다가갈 때만 갤럭시 핏3로 진동 알림을 보냅니다.</string>
+</resources>

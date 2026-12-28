@@ -1,0 +1,5 @@
+# Copy this file to local.properties and fill in your values.
+# Do NOT commit local.properties to version control.
+sdk.dir=/opt/android-sdk
+# KAKAO_REST_API_KEY=your_kakao_rest_api_key
+# TMAP_APP_KEY=your_tmap_app_key
